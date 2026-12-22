@@ -18,6 +18,8 @@
   /></a>
 </h1>
 
+[![Audit](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Audit.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Audit.yml?query=branch%3Adevelop)
+[![Deny](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Deny.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Deny.yml?query=branch%3Adevelop)
 [![Rustdoc](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Rustdoc.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Rustdoc.yml?query=branch%3Adevelop)
 [![Clippy](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Clippy.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Clippy.yml?query=branch%3Adevelop)
 [![Rustfmt](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Rustfmt.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Rustfmt.yml?query=branch%3Adevelop)
