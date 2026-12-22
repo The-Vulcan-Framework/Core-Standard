@@ -18,7 +18,7 @@
   /></a>
 </h1>
 
-<p align="center">
+<p>
   <a href="https://github.com/The-Vulcan-Framework/Core-Standard/commits/develop/">
     <img src="https://img.shields.io/github/last-commit/The-Vulcan-Framework/Core-Standard/develop?style=flat&amp;logo=github&amp;labelColor=30363d" alt="Last commit on develop" />
   </a>
