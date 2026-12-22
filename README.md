@@ -10,7 +10,7 @@
   /></a>
   <a href="./CHANGELOG.md">
     <img src="https://img.shields.io/badge/Version-0.1.0-FF5722?style=flat&amp;labelColor=30363d"
-      alt="Development version"
+      alt="Development version 0.1.0"
   /></a>
   <a href="./LICENSE">
     <img src="https://img.shields.io/badge/License-Vulcan%201.0-FF5722?style=flat&amp;labelColor=30363d"
@@ -18,35 +18,16 @@
   /></a>
 </h1>
 
-<p>
-  <a href="https://github.com/The-Vulcan-Framework/Core-Standard">
-    <img src="https://img.shields.io/github/created-at/The-Vulcan-Framework/Core-Standard?style=flat&amp;logo=github&amp;label=created&amp;labelColor=30363d" alt="Repository creation date" />
+<p align="center">
+  <a href="https://github.com/The-Vulcan-Framework/Core-Standard/commits/develop/">
+    <img src="https://img.shields.io/github/last-commit/The-Vulcan-Framework/Core-Standard/develop?style=flat&amp;logo=github&amp;labelColor=30363d" alt="Last commit on develop" />
   </a>
-  <a href="https://github.com/The-Vulcan-Framework/Core-Standard/commits/master/">
-    <img src="https://img.shields.io/github/last-commit/The-Vulcan-Framework/Core-Standard/master?style=flat&amp;logo=github&amp;labelColor=30363d" alt="Last commit on master" />
+  <a href="https://github.com/The-Vulcan-Framework/Core-Standard/commits/develop/">
+    <img src="https://img.shields.io/github/commit-activity/m/The-Vulcan-Framework/Core-Standard/develop?style=flat&amp;logo=github&amp;label=commits&amp;labelColor=30363d" alt="Monthly commit activity on develop" />
   </a>
-  <a href="https://github.com/The-Vulcan-Framework/Core-Standard/graphs/commit-activity">
-    <img src="https://img.shields.io/github/commit-activity/m/The-Vulcan-Framework/Core-Standard/master?style=flat&amp;logo=github&amp;label=commits&amp;labelColor=30363d" alt="Monthly commit activity" />
+  <a href="https://github.com/The-Vulcan-Framework/Core-Standard/compare/master...develop">
+    <img src="https://img.shields.io/github/commits-difference/The-Vulcan-Framework/Core-Standard?base=master&amp;head=develop&amp;style=flat&amp;logo=github&amp;label=ahead%20of%20master&amp;labelColor=30363d" alt="Commits on develop ahead of master" />
   </a>
-  <a href="https://github.com/The-Vulcan-Framework/Core-Standard/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/The-Vulcan-Framework/Core-Standard?style=flat&amp;logo=github&amp;labelColor=30363d" alt="Repository contributors" />
-  </a>
-<a href="https://github.com/The-Vulcan-Framework/Core-Standard/">
-    <img src="https://img.shields.io/github/languages/count/The-Vulcan-Framework/Core-Standard?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjRweCIgdmlld0JveD0iMCAtOTYwIDk2MCA5NjAiIHdpZHRoPSIyNHB4IiBmaWxsPSIjOTU5ZGE1Ij48cGF0aCBkPSJNMzIwLTI0MCA4MC00ODBsMjQwLTI0MCA1NyA1Ny0xODQgMTg0IDE4MyAxODMtNTYgNTZabTMyMCAwLTU3LTU3IDE4NC0xODQtMTgzLTE4MyA1Ni01NiAyNDAgMjQwLTI0MCAyNDBaIi8+PC9zdmc+&logoColor=959da5&label=language%20count&labelColor=31373e"
-      alt="GitHub language count"
-  /></a>
-  <a href="https://github.com/The-Vulcan-Framework/Core-Standard/">
-    <img src="https://img.shields.io/github/languages/top/The-Vulcan-Framework/Core-Standard?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjRweCIgdmlld0JveD0iMCAtOTYwIDk2MCA5NjAiIHdpZHRoPSIyNHB4IiBmaWxsPSIjOTU5ZGE1Ij48cGF0aCBkPSJNMzIwLTI0MCA4MC00ODBsMjQwLTI0MCA1NyA1Ny0xODQgMTg0IDE4MyAxODMtNTYgNTZabTMyMCAwLTU3LTU3IDE4NC0xODQtMTgzLTE4MyA1Ni01NiAyNDAgMjQwLTI0MCAyNDBaIi8+PC9zdmc+&logoColor=959da5&label=top%20language&labelColor=31373e"
-      alt="GitHub top language"
-  /></a>
-  <a href="https://github.com/The-Vulcan-Framework/Core-Standard">
-    <img src="https://img.shields.io/github/repo-size/The-Vulcan-Framework/Core-Standard?style=flat&amp;logo=github&amp;labelColor=30363d"
-      alt="Repository size"
-  /></a>
-  <a href="https://github.com/The-Vulcan-Framework/Core-Standard">
-    <img src="https://img.shields.io/github/languages/code-size/The-Vulcan-Framework/Core-Standard?style=flat&amp;logo=github&amp;labelColor=30363d"
-      alt="Source code size"
-  /></a>
 </p>
 
 **Vulcan Core Standard** is the free Standard edition of
@@ -55,200 +36,107 @@
 It provides the fundamental types, contracts, and abstractions for building
 modular, type-safe, and maintainable Rust applications.
 
+> [!WARNING]
+> You are viewing the **`develop` branch**. Use it for development and testing only.
+> Public APIs may change without notice. Avoid deploying this branch to production.
+
+[View master](https://github.com/The-Vulcan-Framework/Core-Standard/tree/master) ·
+[Compare changes](https://github.com/The-Vulcan-Framework/Core-Standard/compare/master...develop) ·
+[Read the changelog](./CHANGELOG.md)
+
 ---
 
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> About Vulcan
+## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Development Workflow
 
-**Vulcan** is a modular Rust framework designed for building HTTP services,
-command-line tools, desktop applications, background workers, and other
-application types.
+Contributors target `develop` when submitting features and bug fixes.
+Maintainers integrate changes here, check compatibility across Vulcan crates,
+and create release branches from `develop`.
 
-Its architecture is guided by the following principles.
-
-- **Rust First** – Embrace Rust's ownership model, type system, and idioms.
-- **Modularity** – Build independent, reusable, and composable components.g
-- **Type Safety** – Express constraints and invariants through the type system.
-- **Memory Safety** – Prefer safe Rust and explicit ownership.
-- **Performance** – Minimize unnecessary allocations and runtime overhead.
-- **Explicitness** – Keep dependencies, behavior, and control flow visible.
-- **Portability** – Support multiple platforms and execution environments.
-- **Maintainability** – Preserve clear boundaries and predictable APIs.
-
-Vulcan combines layered architecture with ports and adapters to separate
-application logic from execution environments and external integrations.
-
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Repository Purpose
-
-Vulcan Core Standard defines the fundamental building blocks shared
-across the Vulcan ecosystem.
-
-Its responsibilities include defining reusable abstractions, common types,
-fundamental contracts, and conventions that higher-level components
-can build upon.
-
-The Core is designed to remain independent of specific application domains,
-execution environments, transport protocols, and infrastructure providers.
-
-The following responsibilities belong to higher architectural layers.
-
-- Application bootstrapping and execution lifecycle
-- Dependency injection and service management
-- Configuration management
-- HTTP, CLI, and other transport protocols
-- Database and storage integrations
-- Application-specific business logic
-
-Keeping these responsibilities separate allows the Core to remain small,
-predictable, reusable, and independently testable.
-
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Architecture
-
-The Vulcan Framework organizes its components into six architectural layers.
-
-| Layer | Name | Responsibility |
-|-------|------|----------------|
-| L0 | Standard | Fundamental types, contracts, and abstractions |
-| L1 | Foundation | Reusable building blocks and supporting components |
-| L2 | Runtime | Application execution, lifecycle, and orchestration |
-| L3 | Capability | Reusable functional capabilities |
-| L4 | Adapter | Transport protocols and external integrations |
-| L5 | Application | Application composition and business logic |
-
-Dependencies may point toward lower layers or remain within the same
-layer, provided that no circular dependencies are introduced.
-
-Core Standard is designed to remain independent of higher-level
-Vulcan components.
-
-Architectural decisions follow the principles of explicit dependencies,
-minimal coupling, clear ownership, and separation of concerns.
-
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Requirements
-
-| Requirement | Specification |
-|-------------|---------------|
-| Programming language | Rust |
-| Rust edition | 2024 |
-| Minimum supported Rust version (MSRV) | 1.85.0 |
-| Toolchain | Stable |
-| Package manager | Cargo |
-| Documentation | Rustdoc |
-
-### Target Platforms
-
-| Platform | Architecture | Support Target |
-|----------|--------------|----------------|
-| Linux | x86_64, ARM64 | Primary |
-| Windows | x86_64, ARM64 | Primary |
-| macOS | x86_64, ARM64 | Primary |
-| FreeBSD | x86_64 | Secondary |
-
-Additional platforms may be supported depending on individual
-component requirements and compatibility.
-
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Installation
-
-> [!IMPORTANT]
-> Vulcan Core Standard is currently under active development.
-> A stable release is not yet available.
-> Public APIs and implementation details may change without notice.
-
-Installation instructions will be provided with the first published release.
-
-For development and experimental usage, refer to the
-[development branch](https://github.com/The-Vulcan-Framework/Core-Standard/tree/develop).
-
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Documentation
-
-Project documentation covers architectural principles, public APIs,
-component responsibilities, and usage examples.
-
-- [Official Website](https://the-vulcan-framework.github.io/)
-- [GitHub Organization](https://github.com/The-Vulcan-Framework)
-- [Changelog](./CHANGELOG.md)
-
-Once the crate is available locally, API documentation can be generated
-using Rustdoc.
+The version in [Cargo.toml](./Cargo.toml) identifies the package under
+development. Commits with the same version can expose different APIs.
+When reporting a problem, include the commit you tested.
 
 ```sh
-cargo doc --no-deps --open
+git rev-parse HEAD
 ```
 
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Versioning and Support
+## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Core Design
 
-Vulcan Core Standard follows
-[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+The [library root](./src/lib.rs) declares `#![no_std]`. Core Standard uses
+Rust's `core` library and keeps its public contracts independent of `alloc`,
+`std`, and third-party crates.
 
-| Version | Description |
-|---------|-------------|
-| MAJOR | Backward-incompatible changes |
-| MINOR | Backward-compatible functionality |
-| PATCH | Backward-compatible fixes |
+When designing a contract, consider whether an implementation could use
+borrowed data or fixed-size storage. For example, returning `&str` lets an
+implementation expose text without requiring callers to allocate a `String`.
 
-During initial development (`0.x.x`), public APIs may change between
-releases as the architecture evolves.
+## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Getting Started
 
-All notable changes are documented in the [Changelog](./CHANGELOG.md).
+Use stable Rust with Cargo, Rustfmt, and Clippy. The minimum supported Rust
+version is **1.85.0** and the crate uses **Rust 2024**.
 
-For release lifecycle information, maintenance periods, and security
-support, refer to the
-[Supported Versions](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/SUPPORTED_VERSIONS.md)
-policy.
+```sh
+git clone --branch develop https://github.com/The-Vulcan-Framework/Core-Standard.git
+cd Core-Standard
+rustup component add rustfmt clippy
+```
 
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Security
+### Local Checks
 
-The Vulcan Framework takes security vulnerabilities seriously.
+Run these commands from the repository root before opening a pull request.
 
-If you discover a potential vulnerability, please report it privately
-according to our
+```sh
+cargo fmt --all -- --check
+cargo check --locked --all-targets
+cargo clippy --locked --all-targets -- -D warnings
+cargo test --locked
+cargo doc --locked --no-deps
+```
+
+To browse the generated API documentation locally, run
+`cargo doc --locked --no-deps --open`.
+
+## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Testing in Another Project
+
+Choose one of the following dependencies in the consuming project's
+`Cargo.toml`. Both configurations expose the library as `vulcan_core`.
+
+### Git Dependency
+
+Use this configuration to test commits from `develop`.
+
+```toml
+[dependencies]
+vulcan-core = { package = "vulcan-core-standard", git = "https://github.com/The-Vulcan-Framework/Core-Standard.git", branch = "develop" }
+```
+
+If the consuming project already has a lockfile, run
+`cargo update -p vulcan-core-standard` there to test a newer commit.
+
+### Local Dependency
+
+To test uncommitted changes, place the consuming project and
+`Core-Standard` in the same parent directory. For example, use this
+entry in `Vulcan-Playground/Cargo.toml`.
+
+```toml
+[dependencies]
+vulcan-core = { package = "vulcan-core-standard", path = "../Core-Standard" }
+```
+
+Run `cargo check` in the consuming project to verify the dependency.
+The local path uses whichever branch is checked out in `Core-Standard`.
+
+## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Contributing
+
+Read the [Contributing Guidelines](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/CONTRIBUTING.md)
+and [Code of Conduct](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/CODE_OF_CONDUCT.md).
+For changes to shared contracts, follow the RFC process in the
+[Governance Model](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/GOVERNANCE.md).
+
+Report bugs through [GitHub Issues](https://github.com/The-Vulcan-Framework/Core-Standard/issues).
+Report suspected vulnerabilities privately by following the
 [Security Policy](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/SECURITY.md).
-
-Do not disclose unresolved security vulnerabilities through public
-issues, pull requests, or discussions.
-
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Community
-
-[![Watchers](https://img.shields.io/github/watchers/The-Vulcan-Framework/Core-Standard?style=social)](https://github.com/The-Vulcan-Framework/Core-Standard/watchers)
-[![Stars](https://img.shields.io/github/stars/The-Vulcan-Framework/Core-Standard?style=social)](https://github.com/The-Vulcan-Framework/Core-Standard/stargazers)
-[![Forks](https://img.shields.io/github/forks/The-Vulcan-Framework/Core-Standard?style=social)](https://github.com/The-Vulcan-Framework/Core-Standard/forks)
-
-The Vulcan Framework welcomes community participation, feedback,
-and contributions across its ecosystem.
-
-- Review our [Code of Conduct](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/CODE_OF_CONDUCT.md)
-  to understand the standards of behavior expected within our community.
-- Read our [Contributing Guidelines](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/CONTRIBUTING.md)
-  to learn how to contribute to the project.
-- Explore our [Governance Model](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/GOVERNANCE.md)
-  to understand organizational roles, decision-making, the RFC process,
-  and release management.
-
-## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Support
-
-<p>
-  <a href="https://github.com/The-Vulcan-Framework/Core-Standard/issues">
-    <img src="https://img.shields.io/github/issues/The-Vulcan-Framework/Core-Standard?label=open%20issues&amp;style=flat&amp;logo=github&amp;labelColor=30363d"
-      alt="Open issues"
-  /></a>
-  <a href="https://github.com/The-Vulcan-Framework/Core-Standard/pulls">
-    <img src="https://img.shields.io/github/issues-pr/The-Vulcan-Framework/Core-Standard?style=flat&amp;logo=github&amp;labelColor=30363d"
-      alt="Open pull requests"
-  /></a>
-</p>
-
-For assistance with Vulcan Core Standard, use the following resources.
-
-- [GitHub Discussions](https://github.com/orgs/The-Vulcan-Framework/discussions)
-  for questions, technical guidance, and general discussions.
-- [GitHub Issues](https://github.com/The-Vulcan-Framework/Core-Standard/issues)
-  for bug reports and repository-specific issues.
-- [Support Guidelines](https://github.com/The-Vulcan-Framework/.github/blob/master/.github/SUPPORT.md)
-  for information about requesting assistance.
-- [Official Documentation](https://the-vulcan-framework.github.io/)
-  for guides, examples, and technical references.
-
-Standard edition support is provided on a best-effort basis,
-without guaranteed response or resolution times.
 
 ## <img src="https://the-vulcan-framework.github.io/resources/graphics/icons/vulcan.svg" width="15" alt="" /> Authors and Contributors
 
