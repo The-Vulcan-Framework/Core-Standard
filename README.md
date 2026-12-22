@@ -18,6 +18,13 @@
   /></a>
 </h1>
 
+[![Clippy](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Clippy.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Clippy.yml?query=branch%3Adevelop)
+[![Rustfmt](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Rustfmt.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Rustfmt.yml?query=branch%3Adevelop)
+[![Tests](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Tests.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Tests.yml?query=branch%3Adevelop)
+[![MSRV](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/MSRV.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/MSRV.yml?query=branch%3Adevelop)
+[![Coverage](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Coverage.yml/badge.svg?branch=develop)](https://github.com/The-Vulcan-Framework/Core-Standard/actions/workflows/Coverage.yml?query=branch%3Adevelop)
+[![Codecov](https://codecov.io/gh/The-Vulcan-Framework/Core-Standard/branch/develop/graph/badge.svg)](https://app.codecov.io/gh/The-Vulcan-Framework/Core-Standard/tree/develop)
+
 <p>
   <a href="https://github.com/The-Vulcan-Framework/Core-Standard/commits/develop/">
     <img src="https://img.shields.io/github/last-commit/The-Vulcan-Framework/Core-Standard/develop?style=flat&amp;logo=github&amp;labelColor=30363d" alt="Last commit on develop" />
