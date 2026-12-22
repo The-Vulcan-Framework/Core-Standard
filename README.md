@@ -9,7 +9,7 @@
       alt="Release status: Development"
   /></a>
   <a href="./CHANGELOG.md">
-    <img src="https://img.shields.io/badge/Version-0.0.0-FF5722?style=flat&amp;labelColor=30363d"
+    <img src="https://img.shields.io/badge/Version-0.1.0-FF5722?style=flat&amp;labelColor=30363d"
       alt="Development version"
   /></a>
   <a href="./LICENSE">
